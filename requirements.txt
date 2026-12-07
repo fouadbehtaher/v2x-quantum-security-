@@ -38,7 +38,7 @@ pycryptodome==3.19.0
 
 # Utilities
 jupyter==1.0.0
-tqdm==4.66.1
+tqdm==4.70.1
 click==8.1.7
 colorama==0.4.6
 pyyaml==6.0.1
