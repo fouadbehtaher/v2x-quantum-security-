@@ -6,7 +6,7 @@
 # (The PyPI package named "sumo" is an unrelated solid-state physics tool.)
 
 # Quantum Computing
-qiskit==0.44.1
+qiskit==1.4.2
 qiskit-aer==0.12.0
 qiskit-ibm-runtime==0.12.0
 # cirq-core (not the cirq meta package): cirq 1.2.0 pulls cirq-rigetti -> pyquil -> pydantic<2, which conflicts with pydantic==2.5.0 (fastapi stack).
