@@ -27,6 +27,6 @@ debugpy==1.8.0
 
 # Build & Packaging
 setuptools==68.2.2
-wheel==0.41.2
+wheel==0.46.2
 twine==4.0.2
 build==1.0.3
