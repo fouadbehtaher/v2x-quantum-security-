@@ -8,7 +8,7 @@
 # Quantum Computing
 qiskit==0.44.1
 qiskit-aer==0.12.0
-qiskit-ibm-runtime==0.12.0
+qiskit-ibm-runtime==0.21.2
 # cirq-core (not the cirq meta package): cirq 1.2.0 pulls cirq-rigetti -> pyquil -> pydantic<2, which conflicts with pydantic==2.5.0 (fastapi stack).
 # Nothing in src/ imports cirq; the vendor backends (rigetti, aqt, google, ionq, pasqal) are not installed.
 cirq-core==1.2.0
