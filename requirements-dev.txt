@@ -26,7 +26,7 @@ ipython==8.17.2
 debugpy==1.8.0
 
 # Build & Packaging
-setuptools==68.2.2
+setuptools==84.1.0
 wheel==0.41.2
 twine==4.0.2
 build==1.0.3
