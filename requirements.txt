@@ -33,7 +33,7 @@ seaborn==0.13.0
 
 # Networking & Security
 scapy==2.5.0
-cryptography==41.0.7
+cryptography==50.0.0
 pycryptodome==3.19.0
 
 # Utilities
